@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    echo 'RH MANGNT';
+Route::middleware(['auth'])->group(function () {
+    Route::view('/home', 'home');
+    
 });
